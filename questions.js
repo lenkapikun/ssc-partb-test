@@ -18,7 +18,7 @@
   community = the WhatsApp community link used by the "Join" buttons.
 */
 window.QUESTION_BANK = {
-  community: "https://wa.me/918019968822?text=Hi%2C%20I%20want%20to%20join%20the%20Career%20Point%20Class%2010%20WhatsApp%20community",
+  community: "https://chat.whatsapp.com/LOZUwJa3LpaGch8nicmH0E",
   subjects: [
   {
     id: "maths", name: "Mathematics", short: "Maths",
