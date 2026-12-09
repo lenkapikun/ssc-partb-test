@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TS SSC Part B Practice Test · Career Point Hyderabad</title>
+<meta name="description" content="Free TS SSC Class 10 Part B (objective) practice tests for Maths, Physical Science and Biological Science by Career Point Hyderabad. Pick a chapter, set your time, get your score.">
+<meta name="theme-color" content="#123a9c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123a9c'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%23fff'%3EC%3Ctspan fill='%23ff4a4f'%3EP%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#123a9c;--blue2:#0d2a73;--red:#e0262b;--gold:#f0a400;--green:#0b8a5f;--ink:#0b1633;--mut:#56627f;--line:#e1e6f2;--card:#f5f7fc;--soft:#edf2ff;--bg:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans",system-ui,sans-serif}
+h1,h2,h3,.o{font-family:Outfit,system-ui,sans-serif;letter-spacing:-.015em;line-height:1.15;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #ff8a8d;outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(4vw,16px)}
+[hidden]{display:none!important}
+
+/* header */
+header{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-90px;top:-110px;width:240px;height:240px;border-radius:50%;background:var(--red);opacity:.5}
+header::before{content:"";position:absolute;right:-50px;bottom:-80px;width:150px;height:150px;border-radius:50%;background:var(--gold);opacity:0}
+header{border-bottom:5px solid var(--red)}
+.hd{display:flex;align-items:center;gap:14px;padding:14px 0;position:relative;z-index:1}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.mark{width:44px;height:44px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;font:900 20px/1 Outfit,sans-serif;color:var(--blue);letter-spacing:-.04em;flex:none;white-space:nowrap}
+.mark b{color:var(--red)}
+.wm{font:800 20px/1 Outfit,sans-serif;letter-spacing:.02em}
+.wm span{color:#ff7a7e}
+.wm small{display:block;font:600 11px/1.3 "Noto Sans",sans-serif;letter-spacing:.18em;color:#c3d1fb;margin-top:3px}
+.hd .sp{flex:1}
+.tag{background:rgba(255,255,255,.14);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+.hero{position:relative;z-index:1;padding:10px 0 30px}
+.hero h1{font-size:clamp(28px,5vw,42px);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#dbe4ff;margin:10px 0 0;max-width:40em}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.steps span{background:rgba(255,255,255,.12);border-radius:10px;padding:6px 12px;font-size:14px;font-weight:600}
+.steps b{color:var(--gold);margin-right:6px}
+
+main{padding:26px 0 40px}
+.sec{margin-bottom:26px}
+.sec h2{font-size:20px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.sec h2 .n{width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;flex:none}
+
+/* subjects */
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.sub{text-align:left;border:2px solid var(--line);background:var(--card);border-radius:16px;padding:16px;display:flex;gap:12px;align-items:center;transition:border-color .15s,transform .15s}
+.sub:hover{border-color:#9db2ea;transform:translateY(-1px)}
+.sub[aria-pressed=true]{border-color:var(--blue);background:var(--soft);box-shadow:0 0 0 3px rgba(18,58,156,.12)}
+.sub .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font:800 20px Outfit,sans-serif;color:#fff;flex:none}
+.sub b{display:block;font:700 17px Outfit,sans-serif}
+.sub small{color:var(--mut);font-size:13px}
+
+/* chapters */
+.chs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:8px}
+.ch{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer;background:#fff;min-height:52px}
+.ch:hover{border-color:#9db2ea}
+.ch input{accent-color:var(--blue);width:18px;height:18px;flex:none;margin:0}
+.ch:has(input:checked){border-color:var(--blue);background:var(--soft)}
+.ch .t{flex:1;font-weight:600;font-size:15px;line-height:1.3}
+.ch .t small{display:block;font-weight:500;color:var(--mut);font-size:12.5px;margin-top:2px}
+.ch .num{font:700 13px Outfit,sans-serif;color:var(--blue);background:#fff;border:1px solid var(--line);border-radius:8px;padding:2px 7px;flex:none}
+.ch.all{grid-column:1/-1;border-style:dashed}
+.best{color:var(--green);font-weight:700}
+.smp{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7a5200;background:#fff3d6;border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+
+/* settings */
+.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.box{border:1.5px solid var(--line);border-radius:14px;padding:14px;background:var(--card)}
+.box label{display:block;font-weight:700;font-size:14px;margin-bottom:8px}
+.box input[type=text],.box input[type=number],.box select{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;background:#fff;font-size:16px}
+.chipsel{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chipsel button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:5px 12px;font-size:14px;font-weight:600;min-height:36px}
+.chipsel button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.hint{font-size:13px;color:var(--mut);margin-top:6px}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:18px}
+.btn{border:0;border-radius:12px;padding:12px 22px;font:700 17px Outfit,sans-serif;min-height:50px;display:inline-flex;align-items:center;gap:8px;justify-content:center}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 6px 16px rgba(224,38,43,.28)}
+.btn.red:hover{background:#c81e23}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--blue)}
+.btn:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.err{color:var(--red);font-weight:600;font-size:14px}
+
+/* test */
+.bar{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff;box-shadow:0 4px 14px rgba(11,22,51,.18)}
+.bar .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.bar .mark{width:36px;height:36px;font-size:16px;border-radius:10px}
+.bar .info{flex:1;font-size:13px;line-height:1.3;color:#c3d1fb}
+.bar .info b{display:block;color:#fff;font:700 15px Outfit,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font:800 22px/1 Outfit,sans-serif;background:#fff;color:var(--blue);border-radius:10px;padding:8px 12px;font-variant-numeric:tabular-nums;min-width:92px;text-align:center}
+.timer.low{background:var(--red);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.7}}
+.prog{height:5px;background:rgba(255,255,255,.2)}
+.prog i{display:block;height:100%;background:var(--gold);transition:width .25s}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:20px;padding:22px 0 40px}
+@media(max-width:760px){.tgrid{grid-template-columns:1fr}}
+.qcard{border:1.5px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,26px);position:relative;overflow:hidden;background:#fff}
+.qcard::after{content:"CAREER POINT";position:absolute;right:14px;bottom:10px;font:900 13px Outfit,sans-serif;letter-spacing:.2em;color:rgba(18,58,156,.08);pointer-events:none}
+.qmeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;font-size:13px;color:var(--mut);font-weight:600}
+.qmeta .qn{background:var(--red);color:#fff;border-radius:8px;padding:3px 10px;font:700 14px Outfit,sans-serif}
+.qtext{font-size:clamp(18px,2.4vw,21px);font-weight:600;line-height:1.45;margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;width:100%;border:2px solid var(--line);background:#fff;border-radius:14px;padding:12px 14px;font-size:17px;min-height:56px;transition:border-color .12s,background .12s}
+.opt:hover{border-color:#9db2ea}
+.opt .l{width:32px;height:32px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font:700 15px Outfit,sans-serif;flex:none;color:var(--mut)}
+.opt[aria-checked=true]{border-color:var(--blue);background:var(--soft)}
+.opt[aria-checked=true] .l{background:var(--blue);border-color:var(--blue);color:#fff}
+.qnav{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+.qnav .sp{flex:1}
+.flag[aria-pressed=true]{background:#fff3d6;border-color:var(--gold)}
+.side{border:1.5px solid var(--line);border-radius:18px;padding:16px;align-self:start;position:sticky;top:76px;background:var(--card)}
+@media(max-width:760px){.side{position:static}}
+.side h3{font-size:15px;margin-bottom:10px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px}
+.pal button{height:40px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font:700 14px Outfit,sans-serif}
+.pal button.ans{background:var(--blue);border-color:var(--blue);color:#fff}
+.pal button.flg{box-shadow:inset 0 -4px 0 var(--gold)}
+.pal button.cur{outline:3px solid var(--red);outline-offset:1px}
+.legend{display:grid;gap:4px;font-size:12.5px;color:var(--mut);margin:12px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line);background:#fff}
+.legend i.a{background:var(--blue);border-color:var(--blue)}
+.legend i.f{box-shadow:inset 0 -3px 0 var(--gold)}
+.side .btn{width:100%}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(11,22,51,.55);display:grid;place-items:center;z-index:50;padding:16px}
+.modal .in{background:#fff;border-radius:18px;max-width:420px;width:100%;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal h3{font-size:22px;margin-bottom:8px}
+.modal p{color:var(--mut);margin:0 0 16px}
+.modal .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+
+/* result */
+.rcard{border-radius:22px;overflow:hidden;border:1.5px solid var(--line);margin:22px 0}
+.rtop{background:var(--blue);color:#fff;padding:22px clamp(16px,3vw,28px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;position:relative;overflow:hidden}
+.rtop::after{content:"";position:absolute;right:-50px;bottom:-70px;width:180px;height:180px;border-radius:50%;background:var(--red);opacity:.3}
+@media(max-width:560px){.rtop{grid-template-columns:1fr;text-align:center}}
+.ring{--p:0;width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--gold) calc(var(--p)*1%),rgba(255,255,255,.16) 0);display:grid;place-items:center;margin:0 auto;position:relative;z-index:1}
+.ring div{width:118px;height:118px;border-radius:50%;background:var(--blue);display:grid;place-items:center;text-align:center}
+.ring b{font:900 36px/1 Outfit,sans-serif;display:block}
+.ring small{font-size:13px;color:#c3d1fb}
+.rtop .txt{position:relative;z-index:1}
+.rtop h2{font-size:clamp(22px,3.4vw,30px);font-weight:800}
+.rtop p{color:#dbe4ff;margin:6px 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line)}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats div{background:#fff;padding:14px;text-align:center}
+.stats b{display:block;font:800 26px Outfit,sans-serif}
+.stats small{color:var(--mut);font-size:13px;font-weight:600}
+.c-g{color:var(--green)}.c-r{color:var(--red)}.c-m{color:var(--mut)}
+.rfoot{background:var(--card);padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-size:13px;color:var(--mut);font-weight:600}
+.ract{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.wa{background:#1fa855;color:#fff}
+.rev h2{font-size:22px;margin-bottom:6px}
+.filt{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.ri{border:1.5px solid var(--line);border-left:6px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.ri.ok{border-left-color:var(--green)}
+.ri.no{border-left-color:var(--red)}
+.ri.sk{border-left-color:#a8b3d3}
+.ri .h{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:700;margin-bottom:6px}
+.ri .h .st{border-radius:6px;padding:1px 8px;color:#fff}
+.ri.ok .st{background:var(--green)}.ri.no .st{background:var(--red)}.ri.sk .st{background:#8a96b8}
+.ri .q{font-weight:600;margin-bottom:8px}
+.ri ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:15px}
+.ri li{padding:5px 10px;border-radius:8px}
+.ri li.right{background:#e3f6ee;color:#065c3f;font-weight:600}
+.ri li.wrong{background:#ffe9ea;color:#a3151a;text-decoration:line-through}
+.ri .e{font-size:14px;color:var(--mut);margin-top:8px}
+.ri .e b{color:var(--ink)}
+
+footer{background:var(--blue2);color:#c3d1fb;font-size:14px}
+footer .wrap{padding-top:22px;padding-bottom:22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+footer a{color:#fff;font-weight:600}
+footer .logo .mark{width:38px;height:38px;font-size:17px}
+.cta{background:linear-gradient(90deg,var(--red),#f04a2b);color:#fff;border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:8px}
+.cta b{font:800 19px Outfit,sans-serif;display:block}
+.cta span{font-size:14px;color:#ffe1e2}
+.cta a{background:#fff;color:var(--red);text-decoration:none;border-radius:12px;padding:10px 18px;font:700 16px Outfit,sans-serif}
+@media print{.bar,.ract,.filt,footer,.cta{display:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ HOME ============ -->
+<div id="home">
+<header>
+  <div class="wrap">
+    <div class="hd">
+      <a class="logo" href="https://careerpointhyderabad.com" target="_blank" rel="noopener">
+        <span class="mark">C<b>P</b></span>
+        <span class="wm">CAREER <span>POINT</span><small>HYDERABAD</small></span>
+      </a>
+      <span class="sp"></span>
+      <span class="tag">TS SSC · Class 10</span>
+    </div>
+    <div class="hero">
+      <h1>Part B Practice Test<br><em>Score full 20 in objective</em></h1>
+      <p>One-mark questions from Maths, Physical Science and Biological Science, in the style of previous TS SSC papers. Pick a chapter, set your own time, write the test and see your score with answers.</p>
+      <div class="steps"><span><b>1</b>Choose subject</span><span><b>2</b>Pick chapter</span><span><b>3</b>Set time</span><span><b>4</b>Get result</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="sec">
+    <h2><span class="n">1</span>Choose your subject</h2>
+    <div class="subs" id="subs"></div>
+  </section>
+
+  <section class="sec" id="chSec" hidden>
+    <h2><span class="n">2</span>Pick a chapter</h2>
+    <div class="chs" id="chs"></div>
+  </section>
+
+  <section class="sec" id="setSec" hidden>
+    <h2><span class="n">3</span>Set your test</h2>
+    <div class="set">
+      <div class="box">
+        <label for="nq">Number of questions</label>
+        <select id="nq"></select>
+        <div class="hint" id="nqHint"></div>
+      </div>
+      <div class="box">
+        <label for="mins">Time (minutes)</label>
+        <input type="number" id="mins" min="1" max="180" value="10" inputmode="numeric">
+        <div class="chipsel" id="tchips"></div>
+      </div>
+      <div class="box">
+        <label for="sname">Your name (optional)</label>
+        <input type="text" id="sname" maxlength="40" placeholder="Shown on your result" autocomplete="given-name">
+        <div class="hint">Saved only on this phone.</div>
+      </div>
+    </div>
+    <div class="go">
+      <button class="btn red" id="startBtn">Start test ▸</button>
+      <span class="err" id="err"></span>
+    </div>
+  </section>
+
+  <div class="cta">
+    <div><b>Want full marks in SSC?</b><span>Join Career Point Hyderabad for Class 10 coaching, IIT-JEE & NEET foundation.</span></div>
+    <a href="https://careerpointhyderabad.com" target="_blank" rel="noopener">Visit Career Point</a>
+  </div>
+</main>
+</div>
+
+<!-- ============ TEST ============ -->
+<div id="test" hidden>
+  <div class="bar">
+    <div class="wrap">
+      <span class="mark">C<b>P</b></span>
+      <div class="info"><b id="tTitle"></b><span id="tSub"></span></div>
+      <div class="timer" id="timer" role="timer" aria-live="off">00:00</div>
+    </div>
+    <div class="prog"><i id="prog" style="width:0"></i></div>
+  </div>
+  <div class="wrap tgrid">
+    <div>
+      <div class="qcard">
+        <div class="qmeta"><span class="qn" id="qn"></span><span id="qch"></span></div>
+        <div class="qtext" id="qtext"></div>
+        <div class="opts" id="opts" role="radiogroup"></div>
+      </div>
+      <div class="qnav">
+        <button class="btn ghost" id="prevBtn">◂ Previous</button>
+        <button class="btn ghost flag" id="flagBtn" aria-pressed="false">☆ Review later</button>
+        <span class="sp"></span>
+        <button class="btn ghost" id="clearBtn">Clear</button>
+        <button class="btn blue" id="nextBtn">Next ▸</button>
+      </div>
+    </div>
+    <aside class="side">
+      <h3>Questions</h3>
+      <div class="pal" id="pal"></div>
+      <div class="legend"><span><i class="a"></i>Answered</span><span><i></i>Not answered</span><span><i class="f"></i>Marked for review</span></div>
+      <div class="hint" id="ansCount" style="margin-bottom:10px"></div>
+      <button class="btn red" id="submitBtn">Submit test</button>
+    </aside>
+  </div>
+  <div class="modal" id="modal" hidden>
+    <div class="in" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <h3 id="mTitle">Submit the test?</h3>
+      <p id="mText"></p>
+      <div class="row"><button class="btn ghost" id="mNo">Keep writing</button><button class="btn red" id="mYes">Submit</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ RESULT ============ -->
+<div id="result" hidden>
+<header>
+  <div class="wrap">
+    <div class="hd">
+      <a class="logo" href="https://careerpointhyderabad.com" target="_blank" rel="noopener">
+        <span class="mark">C<b>P</b></span>
+        <span class="wm">CAREER <span>POINT</span><small>HYDERABAD</small></span>
+      </a>
+      <span class="sp"></span>
+      <span class="tag">Your result</span>
+    </div>
+  </div>
+</header>
+<main class="wrap" style="padding-top:0">
+  <div class="rcard" id="rcard">
+    <div class="rtop">
+      <div class="ring" id="ring"><div><span><b id="rScore"></b><small id="rOf"></small></span></div></div>
+      <div class="txt"><h2 id="rMsg"></h2><p id="rInfo"></p></div>
+    </div>
+    <div class="stats">
+      <div><b class="c-g" id="sOk"></b><small>Correct</small></div>
+      <div><b class="c-r" id="sNo"></b><small>Wrong</small></div>
+      <div><b class="c-m" id="sSk"></b><small>Not answered</small></div>
+      <div><b id="sTime"></b><small>Time taken</small></div>
+    </div>
+    <div class="rfoot"><span>Career Point Hyderabad · TS SSC Part B Practice</span><span id="rDate"></span></div>
+  </div>
+  <div class="ract">
+    <button class="btn red" id="retryBtn">↻ Retry this test</button>
+    <button class="btn blue" id="newBtn">New test</button>
+    <a class="btn wa" id="waBtn" target="_blank" rel="noopener" style="text-decoration:none">Share on WhatsApp</a>
+  </div>
+  <section class="rev">
+    <h2>Answer review</h2>
+    <div class="filt chipsel" id="filt">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="no">Wrong</button>
+      <button aria-pressed="false" data-f="sk">Not answered</button>
+      <button aria-pressed="false" data-f="ok">Correct</button>
+    </div>
+    <div id="revList"></div>
+  </section>
+  <div class="cta" style="margin-top:20px">
+    <div><b>Keep practising with Career Point</b><span>Daily tips, important questions and free classes for Class 10.</span></div>
+    <a href="https://careerpointhyderabad.com" target="_blank" rel="noopener">Visit Career Point</a>
+  </div>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span class="logo"><span class="mark">C<b>P</b></span><span class="wm">CAREER <span>POINT</span><small>HYDERABAD</small></span></span>
+    <span>TS SSC Part B practice · <a href="https://careerpointhyderabad.com" target="_blank" rel="noopener">careerpointhyderabad.com</a><br><span id="bankNote"></span></span>
+  </div>
+</footer>
+
+<script src="questions.js"></script>
+<script>
+(function(){
+const BANK = window.QUESTION_BANK || {subjects:[]};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const COLORS = {maths:"#123a9c", ps:"#e0262b", bio:"#0b8a5f"};
+const ICON = {maths:"π", ps:"⚛", bio:"🌿"};
+const store = {
+  get(k,d){try{const v=localStorage.getItem("cp_ssc_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+  set(k,v){try{localStorage.setItem("cp_ssc_"+k,JSON.stringify(v))}catch(e){}}
+};
+let subj = null, chap = null, T = null, tick = null;
+
+$("bankNote").textContent = "Question bank updated " + (BANK.updated || "") + ". Sample questions for practice.";
+$("sname").value = store.get("name","");
+
+/* ---------- home ---------- */
+function renderSubs(){
+  $("subs").innerHTML = BANK.subjects.map(s => {
+    const n = s.chapters.reduce((a,c)=>a+c.questions.length,0);
+    return `<button class="sub" data-id="${esc(s.id)}" aria-pressed="${subj&&subj.id===s.id}">
+      <span class="ic" style="background:${COLORS[s.id]||"#123a9c"}">${ICON[s.id]||esc(s.name[0])}</span>
+      <span><b>${esc(s.name)}</b><small>${s.chapters.length} chapters · ${n} questions</small></span></button>`;
+  }).join("");
+  $("subs").querySelectorAll(".sub").forEach(b => b.onclick = () => {
+    subj = BANK.subjects.find(s => s.id === b.dataset.id); chap = null;
+    renderSubs(); renderChs(); $("chSec").hidden = false; $("setSec").hidden = true;
+    $("chSec").scrollIntoView({behavior:"smooth", block:"start"});
+  });
+}
+function bestTxt(key){
+  const b = store.get("best_"+key, null);
+  return b ? ` · <span class="best">Best ${b.s}/${b.t}</span>` : "";
+}
+function renderChs(){
+  const all = subj.chapters.reduce((a,c)=>a+c.questions.length,0);
+  let h = `<label class="ch all"><input type="radio" name="ch" value="all"><span class="t">All chapters (mixed test)<small>${all} questions${bestTxt(subj.id+"_all")}</small></span><span class="num">★</span></label>`;
+  h += subj.chapters.map((c,i) => `<label class="ch"><input type="radio" name="ch" value="${i}"><span class="t">${esc(c.name)}${c.sample!==false?'<span class="smp">Sample</span>':''}<small>${c.questions.length} questions${bestTxt(subj.id+"_"+i)}</small></span><span class="num">${i+1}</span></label>`).join("");
+  $("chs").innerHTML = h;
+  $("chs").querySelectorAll("input").forEach(r => r.onchange = () => {
+    chap = r.value; setupSettings(); $("setSec").hidden = false;
+    setTimeout(()=>$("setSec").scrollIntoView({behavior:"smooth", block:"start"}), 50);
+  });
+}
+function pool(){
+  if (chap === "all") return subj.chapters.flatMap((c,i)=>c.questions.map(q=>Object.assign({ch:c.name},q)));
+  const c = subj.chapters[+chap]; return c.questions.map(q=>Object.assign({ch:c.name},q));
+}
+let minsTouched = false;
+function setupSettings(){
+  const n = pool().length, opts = [];
+  [5,10,15,20,25,30,40,50].forEach(v => { if (v < n) opts.push(v); });
+  opts.push(n);
+  const def = Math.min(20, n);
+  $("nq").innerHTML = [...new Set(opts)].map(v => `<option value="${v}" ${v===def?"selected":""}>${v}${v===n?" (all)":""}${v===20?" · like the real Part B":""}</option>`).join("");
+  $("nqHint").textContent = n < 20 ? `This chapter has ${n} sample questions now. More coming soon.` : "The real Part B has 20 questions.";
+  if (!minsTouched) $("mins").value = Math.max(1, Math.round(def * 0.75)) ;
+  renderTchips();
+}
+function renderTchips(){
+  const cur = +$("mins").value;
+  $("tchips").innerHTML = [3,5,10,15,20,30].map(m=>`<button type="button" data-m="${m}" aria-pressed="${m===cur}">${m} min</button>`).join("");
+  $("tchips").querySelectorAll("button").forEach(b=>b.onclick=()=>{ $("mins").value=b.dataset.m; minsTouched=true; renderTchips(); });
+}
+$("nq").onchange = () => { if (!minsTouched) $("mins").value = Math.max(1, Math.round(+$("nq").value*0.75)); renderTchips(); };
+$("mins").oninput = () => { minsTouched = true; renderTchips(); };
+
+/* ---------- test ---------- */
+function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+function build(){
+  const n = +$("nq").value;
+  const qs = shuffle(pool()).slice(0, n).map(q => {
+    const idx = q.o.map((_,i)=>i);
+    const order = q.fixed ? idx : shuffle(idx.slice());
+    return {q:q.q, ch:q.ch, e:q.e||"", y:q.y||"", fixed:!!q.fixed, o:order.map(i=>q.o[i]), a:order.indexOf(q.a)};
+  });
+  return qs;
+}
+$("startBtn").onclick = () => {
+  const m = parseInt($("mins").value, 10);
+  if (!subj || chap === null) { $("err").textContent = "Pick a subject and chapter first."; return; }
+  if (!(m >= 1 && m <= 180)) { $("err").textContent = "Enter a time between 1 and 180 minutes."; return; }
+  $("err").textContent = "";
+  store.set("name", $("sname").value.trim());
+  start({mins:m, qs:build(), key: subj.id+"_"+chap,
+         title: subj.name, sub: chap==="all" ? "All chapters" : subj.chapters[+chap].name});
+};
+function start(cfg){
+  T = Object.assign(cfg, {ans: new Array(cfg.qs.length).fill(-1), flag: new Array(cfg.qs.length).fill(false), i:0, t0: Date.now(), end: Date.now() + cfg.mins*60000, done:false});
+  $("home").hidden = true; $("result").hidden = true; $("test").hidden = false;
+  document.querySelector("footer").hidden = true;
+  $("tTitle").textContent = T.title + " · Part B";
+  $("tSub").textContent = T.sub + " · " + T.qs.length + " questions · " + T.mins + " min";
+  show(0); clearInterval(tick); tick = setInterval(upTimer, 250); upTimer();
+  window.scrollTo(0,0);
+}
+function fmt(ms){ const s=Math.max(0,Math.ceil(ms/1000)); const h=Math.floor(s/3600), m=Math.floor(s%3600/60), x=s%60;
+  return (h? h+":"+String(m).padStart(2,"0") : String(m).padStart(2,"0"))+":"+String(x).padStart(2,"0"); }
+function upTimer(){
+  const left = T.end - Date.now();
+  $("timer").textContent = fmt(left);
+  $("timer").classList.toggle("low", left <= 60000);
+  if (left <= 0) finish(true);
+}
+function show(i){
+  T.i = i; const q = T.qs[i];
+  $("qn").textContent = "Q " + (i+1) + " / " + T.qs.length;
+  $("qch").textContent = q.ch + (q.y ? " · " + q.y : "");
+  $("qtext").textContent = q.q;
+  $("opts").innerHTML = q.o.map((o,k)=>`<button class="opt" role="radio" aria-checked="${T.ans[i]===k}" data-k="${k}"><span class="l">${"ABCD"[k]}</span><span>${esc(o)}</span></button>`).join("");
+  $("opts").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ T.ans[i]=+b.dataset.k; show(i); });
+  $("prevBtn").disabled = i===0;
+  $("nextBtn").textContent = i===T.qs.length-1 ? "Finish ▸" : "Next ▸";
+  $("flagBtn").setAttribute("aria-pressed", T.flag[i]);
+  $("flagBtn").textContent = T.flag[i] ? "★ Marked" : "☆ Review later";
+  $("pal").innerHTML = T.qs.map((_,k)=>`<button class="${T.ans[k]>=0?"ans":""} ${T.flag[k]?"flg":""} ${k===i?"cur":""}" data-k="${k}" aria-label="Question ${k+1}">${k+1}</button>`).join("");
+  $("pal").querySelectorAll("button").forEach(b=>b.onclick=()=>show(+b.dataset.k));
+  const a = T.ans.filter(x=>x>=0).length;
+  $("ansCount").textContent = a + " of " + T.qs.length + " answered";
+  $("prog").style.width = (a/T.qs.length*100) + "%";
+}
+$("prevBtn").onclick = () => T.i>0 && show(T.i-1);
+$("nextBtn").onclick = () => T.i<T.qs.length-1 ? show(T.i+1) : ask();
+$("clearBtn").onclick = () => { T.ans[T.i] = -1; show(T.i); };
+$("flagBtn").onclick = () => { T.flag[T.i] = !T.flag[T.i]; show(T.i); };
+$("submitBtn").onclick = ask;
+function ask(){
+  const left = T.ans.filter(x=>x<0).length;
+  $("mText").textContent = left ? `You have ${left} unanswered question${left>1?"s":""}. There is no negative marking, so it is worth trying them.` : "You have answered every question. Ready to see your score?";
+  $("modal").hidden = false; $("mYes").focus();
+}
+$("mNo").onclick = () => $("modal").hidden = true;
+$("mYes").onclick = () => { $("modal").hidden = true; finish(false); };
+document.addEventListener("keydown", e => {
+  if ($("test").hidden || !$("modal").hidden || e.target.tagName==="INPUT") return;
+  const k = e.key.toUpperCase();
+  if ("ABCD".includes(k) && k.length===1 && T.qs[T.i].o[ "ABCD".indexOf(k)] !== undefined) { T.ans[T.i]="ABCD".indexOf(k); show(T.i); }
+  else if (e.key==="ArrowRight") $("nextBtn").click();
+  else if (e.key==="ArrowLeft") $("prevBtn").click();
+});
+window.addEventListener("beforeunload", e => { if (T && !T.done && !$("test").hidden) { e.preventDefault(); e.returnValue = ""; } });
+
+/* ---------- result ---------- */
+function finish(timeUp){
+  if (T.done) return; T.done = true; clearInterval(tick); $("modal").hidden = true;
+  const used = Math.min(Date.now(), T.end) - T.t0;
+  let ok=0,no=0,sk=0;
+  T.qs.forEach((q,k)=>{ if(T.ans[k]<0) sk++; else if(T.ans[k]===q.a) ok++; else no++; });
+  const tot = T.qs.length, pct = Math.round(ok/tot*100);
+  const best = store.get("best_"+T.key, null);
+  if (!best || ok/tot > best.s/best.t) store.set("best_"+T.key, {s:ok, t:tot});
+  const name = store.get("name","");
+  $("rScore").textContent = ok; $("rOf").textContent = "out of " + tot;
+  $("ring").style.setProperty("--p", pct);
+  const msg = pct>=90 ? "Excellent! Full-marks level" : pct>=75 ? "Great work! Almost there" : pct>=50 ? "Good try! Revise and retry" : "Keep going! Practice makes perfect";
+  $("rMsg").textContent = name ? name + ", " + msg.charAt(0).toLowerCase() + msg.slice(1) : msg;
+  $("rInfo").textContent = (timeUp ? "Time up! " : "") + T.title + " · " + T.sub + " · " + pct + "%";
+  $("sOk").textContent = ok; $("sNo").textContent = no; $("sSk").textContent = sk; $("sTime").textContent = fmt(used);
+  $("rDate").textContent = new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+  const url = location.href.split("#")[0];
+  $("waBtn").href = "https://wa.me/?text=" + encodeURIComponent(`I scored ${ok}/${tot} in the TS SSC Part B ${T.title} practice test (${T.sub}) on Career Point Hyderabad. Try it: ${url}`);
+  renderRev("all");
+  $("filt").querySelectorAll("button").forEach(b=>{ b.setAttribute("aria-pressed", b.dataset.f==="all"); b.onclick=()=>{ $("filt").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); renderRev(b.dataset.f); }; });
+  $("test").hidden = true; $("result").hidden = false; document.querySelector("footer").hidden = false;
+  window.scrollTo(0,0);
+}
+function renderRev(f){
+  const items = T.qs.map((q,k)=>{
+    const a = T.ans[k], st = a<0 ? "sk" : a===q.a ? "ok" : "no";
+    if (f!=="all" && f!==st) return "";
+    const lab = {ok:"Correct",no:"Wrong",sk:"Not answered"}[st];
+    return `<div class="ri ${st}"><div class="h"><span>Q${k+1}</span><span class="st">${lab}</span><span class="c-m">${esc(q.ch)}</span></div>
+      <div class="q">${esc(q.q)}</div>
+      <ul>${q.o.map((o,j)=>`<li class="${j===q.a?"right":j===a?"wrong":""}">${"ABCD"[j]}. ${esc(o)}${j===q.a?" ✓":""}${j===a&&j!==q.a?" (your answer)":""}</li>`).join("")}</ul>
+      ${q.e?`<div class="e"><b>Why:</b> ${esc(q.e)}</div>`:""}</div>`;
+  }).join("");
+  $("revList").innerHTML = items || `<p class="c-m">Nothing here.</p>`;
+}
+$("retryBtn").onclick = () => start({mins:T.mins, key:T.key, title:T.title, sub:T.sub,
+  qs: shuffle(T.qs.map(q => { const idx = q.o.map((_,i)=>i), order = q.fixed ? idx : shuffle(idx.slice());
+    return Object.assign({}, q, {o:order.map(i=>q.o[i]), a:order.indexOf(q.a)}); }))});
+$("newBtn").onclick = () => { $("result").hidden = true; $("home").hidden = false; T = null; if (subj) renderChs(); window.scrollTo(0,0); };
+
+renderSubs();
+})();
+</script>
+</body>
+</html>
